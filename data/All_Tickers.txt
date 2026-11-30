@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13857 unique tickers
+# Total: 13858 unique tickers
 A
 AA
 AAA
@@ -9671,6 +9671,7 @@ PORT.W
 POST
 POW
 POWA
+POWB
 POWI
 POWL
 POWR

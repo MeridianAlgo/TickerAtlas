@@ -4755,7 +4755,7 @@ stock:CLIR,CLIR,ClearSign Technologies Corporation,stock,NasdaqCM,United States,
 crypto:CLIST,CLIST,Chainlist,crypto,,,,crypti/cryptocurrencies
 stock:CLLS,CLLS,Cellectis S.A.,stock,NasdaqGM,France,Healthcare,nasdaqtrader+yfinance
 crypto:CLM,CLM,CoinClaim,crypto,,,,crypti/cryptocurrencies
-stock:CLM,CLM,"Cornerstone Strategic Investment Fund, Inc.",stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:CLM,CLM,"Cornerstone Strategic Investment Fund, Inc.",stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:CLMB,CLMB,"Climb Global Solutions, Inc.",stock,NasdaqGM,United States,Technology,nasdaqtrader+yfinance
 crypto:CLMRS,CLMRS,Crolon Mars,crypto,,,,crypti/cryptocurrencies
 stock:CLMT,CLMT,"Calumet, Inc.",stock,NasdaqGS,United States,Basic Materials,nasdaqtrader+yfinance
@@ -5523,7 +5523,7 @@ etf:CTEF,CTEF,Castellan Targeted Equity ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 stock:CTEV,CTEV,Claritev Corporation,stock,NYSE,United States,Healthcare,nasdaqtrader+yfinance
 crypto:CTF,CTF,CyberTime Finance,crypto,,,,crypti/cryptocurrencies
 crypto:CTG,CTG,City Tycoon Games,crypto,,,,crypti/cryptocurrencies
-stock:CTGG,CTGG,Qwest Corporation 6.500% Senior Notes due 2051,stock,NasdaqGS,,,nasdaqtrader+yfinance
+stock:CTGG,CTGG,Qwest Corporation 6.500% Senior Notes due 2051,stock,NYSE,,,nasdaqtrader+yfinance
 stock:CTGO,CTGO,Contango Silver & Gold Inc.,stock,NYSE American,United States,Basic Materials,nasdaqtrader+yfinance
 stock:CTHH,CTHH,Qwest Corporation 6.750% Senior Notes due 2052,stock,NYSE,,,nasdaqtrader+yfinance
 crypto:CTI,CTI,ClinTex CTi,crypto,,,,crypti/cryptocurrencies
@@ -9855,7 +9855,7 @@ crypto:GLINK,GLINK,Gemlink,crypto,,,,crypti/cryptocurrencies
 crypto:GLINT,GLINT,BeamSwap,crypto,,,,crypti/cryptocurrencies
 etf:GLIX,GLIX,Lazard Listed Infrastructure ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:GLL,GLL,ProShares UltraShort Gold,etf,NYSEArca,,,nasdaqtrader+yfinance
-stock:GLLD,GLLD,MicroSectors Gold 3X Leveraged ETN,stock,NYSEArca,,,nasdaqtrader+yfinance
+etf:GLLD,GLLD,MicroSectors Gold 3X Leveraged ETN,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:GLM,GLM,Golem Network Token,crypto,,,,crypti/cryptocurrencies
 stock:GLMD,GLMD,Galmed Pharmaceuticals Ltd.,stock,NasdaqCM,Israel,Healthcare,nasdaqtrader+yfinance
 crypto:GLMR,GLMR,Moonbeam,crypto,,,,crypti/cryptocurrencies
@@ -12148,7 +12148,7 @@ etf:IUSG,IUSG,iShares Core S&P U.S. Growth ETF,etf,NasdaqGM,,,nasdaqtrader+yfina
 etf:IUSV,IUSV,iShares Core S&P U.S. Value ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:IUX,IUX,GeniuX,crypto,,,,crypti/cryptocurrencies
 stock:IVA,IVA,Inventiva S.A.,stock,NasdaqGM,France,Healthcare,nasdaqtrader+yfinance
-stock:IVAI,IVAI,Ives Ultra AI Opportunities Inc.,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
+stock:IVAI,IVAI,Ives Ultra AI Opportunities Inc.,stock,NYSE,,,nasdaqtrader+yfinance
 etf:IVAL,IVAL,Alpha Architect International Quantitative Value ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:IVAR,IVAR,Ivar Coin,crypto,,,,crypti/cryptocurrencies
 crypto:IVC,IVC,Investy Coin,crypto,,,,crypti/cryptocurrencies
@@ -13009,7 +13009,7 @@ crypto:KOIP,KOIP,KoiPond,crypto,,,,crypti/cryptocurrencies
 crypto:KOJI,KOJI,Koji,crypto,,,,crypti/cryptocurrencies
 crypto:KOK,KOK,KOK Coin,crypto,,,,crypti/cryptocurrencies
 crypto:KOKO,KOKO,KokoSwap,crypto,,,,crypti/cryptocurrencies
-etf:KOKU,KOKU,Xtrackers MSCI Kokusai Equity ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
+etf:KOKU,KOKU,Xtrackers MSCI Kokusai Equity ETF,etf,NYSE Arca,,,nasdaqtrader+yfinance
 crypto:KOL,KOL,Kollect,crypto,,,,crypti/cryptocurrencies
 etf:KOLD,KOLD,ProShares UltraShort Bloomberg Natural Gas,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:KOLION,KOLION,Kolion,crypto,,,,crypti/cryptocurrencies
@@ -15812,7 +15812,7 @@ crypto:NDX,NDX,Indexed Finance,crypto,,,,crypti/cryptocurrencies
 stock:NE,NE,Noble Corporation plc,stock,NYSE,United States,Energy,nasdaqtrader+yfinance
 stock:NE.A,NE.A,Noble Corporation plc Tranche 2 Warrants,stock,NYSE,,,nasdaqtrader+yfinance
 stock:NE.W,NE.W,Noble Corporation plc Tranche 1 Warrants,stock,NYSE,,,nasdaqtrader+yfinance
-stock:NEA,NEA,Nuveen AMT-Free Quality Municipal Income Fund,stock,NYSE,,,nasdaqtrader+yfinance
+stock:NEA,NEA,Nuveen AMT-Free Quality Municipal Income Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:NEAL,NEAL,Coineal Token,crypto,,,,crypti/cryptocurrencies
 crypto:NEAR,NEAR,Near,crypto,,,,crypti/cryptocurrencies
 etf:NEAR,NEAR,iShares Short Duration Bond Active ETF,etf,Cboe US,,,nasdaqtrader+yfinance
@@ -16264,7 +16264,7 @@ crypto:NRP,NRP,Neural Protocol,crypto,,,,crypti/cryptocurrencies
 stock:NRP,NRP,Natural Resource Partners L.P.,stock,NYSE,United States,Energy,nasdaqtrader+yfinance
 etf:NRR,NRR,Bitwise NEAR ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:NRS,NRS,NoirShares,crypto,,,,crypti/cryptocurrencies
-etf:NRSH,NRSH,Aztlan North America Nearshoring Stock Selection ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
+etf:NRSH,NRSH,Aztlan North America Nearshoring Stock Selection ETF,etf,NYSE Arca,,,nasdaqtrader+yfinance
 stock:NRSN,NRSN,NeuroSense Therapeutics Ltd.,stock,NasdaqCM,Israel,Healthcare,nasdaqtrader+yfinance
 stock:NRSNW,NRSNW,NeuroSense Therapeutics Ltd.,stock,NasdaqCM,Israel,,nasdaqtrader+yfinance
 stock:NRT,NRT,North European Oil Royalty Trust,stock,NYSE,United States,Energy,nasdaqtrader+yfinance
@@ -18188,6 +18188,7 @@ crypto:POTTER,POTTER,POTTER,crypto,,,,crypti/cryptocurrencies
 crypto:POU,POU,Pou,crypto,,,,crypti/cryptocurrencies
 etf:POW,POW,VistaShares Electrification Supercycle ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:POWA,POWA,Invesco Bloomberg Pricing Power,etf,NYSEArca,,,nasdaqtrader+yfinance
+stock:POWB,POWB,PowerBank Corporation - Common Stock,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:POWELL,POWELL,Jerome Powell,crypto,,,,crypti/cryptocurrencies
 crypto:POWER,POWER,UniPower,crypto,,,,crypti/cryptocurrencies
 stock:POWI,POWI,"Power Integrations, Inc.",stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
