@@ -164,6 +164,7 @@ etf:AAPX,AAPX,T-Rex 2X Long Apple Daily Target ETF,etf,Cboe US,,,nasdaqtrader+yf
 etf:AAPY,AAPY,Kurv Yield Premium Strategy Apple ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 stock:AARD,AARD,"Aardvark Therapeutics, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 crypto:AART,AART,ALL.ART,crypto,,,,crypti/cryptocurrencies
+stock:AASE,AASE,Agassi Sports Entertainment Corp.,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
 crypto:AAST,AAST,AASToken,crypto,,,,crypti/cryptocurrencies
 crypto:AAT,AAT,Agricultural Trade Chain,crypto,,,,crypti/cryptocurrencies
 stock:AAT,AAT,"American Assets Trust, Inc.",stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
@@ -315,7 +316,7 @@ crypto:ACOIN,ACOIN,ACoin,crypto,,,,crypti/cryptocurrencies
 etf:ACOM,ACOM,Harbor Active Commodity ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:ACON,ACON,"Aclarion, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 stock:ACONW,ACONW,"Aclarion, Inc.",stock,NasdaqCM,United States,,nasdaqtrader+yfinance
-etf:ACOR,ACOR,Allspring Large Cap Core Fund,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ACOR,ACOR,Allspring Large Cap Core Fund ETF Class,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ACP,ACP,Anarchists Prime,crypto,,,,crypti/cryptocurrencies
 stock:ACP,ACP,Abrdn Income Credit Strategies Fund,stock,NYSE,United Kingdom,Financial Services,nasdaqtrader+yfinance
 stock:ACP$A,ACP$A,Abrdn Income Credit Strategies Fund,stock,NYSE,United Kingdom,Financial Services,nasdaqtrader+yfinance
@@ -570,7 +571,7 @@ crypto:AGB,AGB,Apes Go Bananas,crypto,,,,crypti/cryptocurrencies
 stock:AGBK,AGBK,Agi Inc.,stock,NYSE,Brazil,Financial Services,nasdaqtrader+yfinance
 stock:AGCC,AGCC,Agencia Comercial Spirits Ltd,stock,NasdaqCM,Taiwan,Consumer Defensive,nasdaqtrader+yfinance
 stock:AGCO,AGCO,AGCO Corporation,stock,NYSE,United States,Industrials,nasdaqtrader+yfinance
-stock:AGD,AGD,Abrdn Global Dynamic Dividend Fund,stock,NYSE,United Kingdom,Financial Services,nasdaqtrader+yfinance
+stock:AGD,AGD,abrdn Global Dynamic Dividend,stock,NYSE,,,nasdaqtrader+yfinance
 etf:AGEM,AGEM,abrdn Emerging Markets Dividend Active ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:AGEN,AGEN,Agenus Inc.,stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 crypto:AGET,AGET,Agetron,crypto,,,,crypti/cryptocurrencies
@@ -587,7 +588,7 @@ stock:AGH,AGH,Aureus Greenway Holdings Inc.,stock,NasdaqCM,United States,Consume
 crypto:AGI,AGI,Delysium,crypto,,,,crypti/cryptocurrencies
 stock:AGI,AGI,Alamos Gold Inc.,stock,NYSE,Canada,Basic Materials,nasdaqtrader+yfinance
 stock:AGIG,AGIG,Abundia Global Impact Group Inc,stock,NYSE American,United States,Utilities,nasdaqtrader+yfinance
-etf:AGII,AGII,Rex AI Growth & Income ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:AGII,AGII,Rex AI Growth & Income ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:AGIO,AGIO,"Agios Pharmaceuticals, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 etf:AGIQ,AGIQ,Sofi Agentic AI ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:AGIV1,AGIV1,SingularityNET v1,crypto,,,,crypti/cryptocurrencies
@@ -724,7 +725,7 @@ stock:AIIA.U,AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting 
 stock:AIIO,AIIO,Robo.ai Inc.,stock,NasdaqCM,United Arab Emirates,Technology,nasdaqtrader+yfinance
 stock:AIIOW,AIIOW,Robo.ai Inc.,stock,NasdaqCM,United Arab Emirates,,nasdaqtrader+yfinance
 stock:AIIR,AIIR,AIR Global PLC,stock,NasdaqCM,United Arab Emirates,Consumer Defensive,nasdaqtrader+yfinance
-etf:AIL,AIL,GraniteShares 2x Long Anthropic Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:AIL,AIL,GraniteShares 2x Long Anthropic Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:AILINK,AILINK,AiLink Token,crypto,,,,crypti/cryptocurrencies
 crypto:AIM,AIM,ModiHost,crypto,,,,crypti/cryptocurrencies
 stock:AIM,AIM,AIM ImmunoTech Inc.,stock,NYSE American,United States,Healthcare,nasdaqtrader+yfinance
@@ -1176,7 +1177,7 @@ stock:ANPA,ANPA,Rich Sparkle Holdings Limited,stock,NasdaqCM,Hong Kong,Industria
 stock:ANRO,ANRO,"Alto Neuroscience, Inc.",stock,NYSE,United States,Healthcare,nasdaqtrader+yfinance
 crypto:ANRX,ANRX,AnRKey X,crypto,,,,crypti/cryptocurrencies
 crypto:ANS,ANS,ANS Crypto Coin,crypto,,,,crypti/cryptocurrencies
-stock:ANS,ANS,GraniteShares 2x Short Anthropic Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
+etf:ANS,ANS,GraniteShares 2x Short Anthropic Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:ANSC,ANSC,Agriculture & Natural Solutions Acquisition Corporation,stock,NasdaqGM,United States,Financial Services,nasdaqtrader+yfinance
 stock:ANSCU,ANSCU,Agriculture & Natural Solutions Acquisition Corporation,stock,NasdaqGM,United States,Financial Services,nasdaqtrader+yfinance
 stock:ANSCW,ANSCW,Agriculture & Natural Solutions Acquisition Corporation,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
@@ -1186,20 +1187,20 @@ crypto:ANT,ANT,Aragon,crypto,,,,crypti/cryptocurrencies
 stock:ANT,ANT,"Anthropic, PBC Class A Common Stock",stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
 stock:ANTA,ANTA,Antalpha Platform Holding Compa,stock,NasdaqGM,Singapore,Financial Services,nasdaqtrader+yfinance
 crypto:ANTC,ANTC,AntiLitecoin,crypto,,,,crypti/cryptocurrencies
-etf:ANTC,ANTC,Defiance 2X ANT Long Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ANTC,ANTC,Defiance 2X ANT Long Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:ANTD,ANTD,Direxion Daily Anthropic Bear 2X ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ANTE,ANTE,ANTE,crypto,,,,crypti/cryptocurrencies
 crypto:ANTEX,ANTEX,Antex,crypto,,,,crypti/cryptocurrencies
 crypto:ANTI,ANTI,Anti Bitcoin,crypto,,,,crypti/cryptocurrencies
 crypto:ANTIS,ANTIS,Antis Inu,crypto,,,,crypti/cryptocurrencies
-stock:ANTO,ANTO,Direxion Daily Anthropic Bull 2X ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
-etf:ANTQ,ANTQ,Defiance 2X ANT Short Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+etf:ANTO,ANTO,Direxion Daily Anthropic Bull 2X ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ANTQ,ANTQ,Defiance 2X ANT Short Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ANTS,ANTS,ANTS Reloaded,crypto,,,,crypti/cryptocurrencies
 etf:ANTT,ANTT,Tradr 2X Long Anthropic Daily ETF,etf,Cboe US,,,nasdaqtrader+yfinance
-etf:ANTU,ANTU,Proshares Ultra Anthropic,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ANTU,ANTU,Proshares Ultra Anthropic,stock,NasdaqGM,,,nasdaqtrader+yfinance
 etf:ANTW,ANTW,Harbor ETF Trust - Anthropic AI Lab Ecosystem ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:ANTX,ANTX,"AN2 Therapeutics, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
-stock:ANTY,ANTY,ProShares UltraShort Anthropic,stock,NasdaqGM,,,nasdaqtrader+yfinance
+etf:ANTY,ANTY,ProShares UltraShort Anthropic,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:ANTZ,ANTZ,Tradr 2X Short Anthropic Daily ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:ANUS,ANUS,URANUS,crypto,,,,crypti/cryptocurrencies
 etf:ANUU,ANUU,Leverage Shares 2X Long Anthropic Daily ETF,etf,Cboe US,,,nasdaqtrader+yfinance
@@ -1217,7 +1218,7 @@ etf:AOHY,AOHY,Angel Oak High Yield Opportunities ETF,etf,NasdaqGM,,,nasdaqtrader
 crypto:AOK,AOK,AOK,crypto,,,,crypti/cryptocurrencies
 etf:AOK,AOK,iShares Core 30/70 Conservative Allocation ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:AOM,AOM,iShares Core 40/60 Moderate Allocation ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-stock:AOMC,AOMC,American Ocean Minerals Corporation - Common Stock,stock,NasdaqCM,United States,Basic Materials,nasdaqtrader+yfinance
+stock:AOMC,AOMC,American Ocean Minerals Corpora,stock,NasdaqCM,United States,Basic Materials,nasdaqtrader+yfinance
 stock:AOMD,AOMD,"Angel Oak Mortgage REIT, Inc. 9",stock,NYSE,,,nasdaqtrader+yfinance
 stock:AOMN,AOMN,"Angel Oak Mortgage REIT, Inc. 9",stock,NYSE,,,nasdaqtrader+yfinance
 stock:AOMR,AOMR,"Angel Oak Mortgage REIT, Inc.",stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
@@ -1272,7 +1273,7 @@ crypto:APIX,APIX,APIX,crypto,,,,crypti/cryptocurrencies
 crypto:APL,APL,Apollo Currency,crypto,,,,crypti/cryptocurrencies
 stock:APLD,APLD,Applied Digital Corporation,stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
 stock:APLE,APLE,"Apple Hospitality REIT, Inc.",stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
-etf:APLG,APLG,Allspring Premier Large Company Growth Fund,etf,NasdaqGM,,,nasdaqtrader+yfinance
+etf:APLG,APLG,Allspring Premier Large Company Growth Fund ETF Class,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:APLM,APLM,"Apollomics, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 stock:APLMW,APLMW,"Apollomics, Inc.",stock,NasdaqCM,,,nasdaqtrader+yfinance
 stock:APLS,APLS,"Apellis Pharmaceuticals, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
@@ -1887,6 +1888,7 @@ stock:AVPT,AVPT,"AvePoint, Inc.",stock,NasdaqGS,United States,Technology,nasdaqt
 crypto:AVR,AVR,Avrora Metaverse,crypto,,,,crypti/cryptocurrencies
 stock:AVR,AVR,Anteris Technologies Global Corp.,stock,NasdaqGM,Australia,Healthcare,nasdaqtrader+yfinance
 etf:AVRE,AVRE,Avantis Real Estate ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
+stock:AVRX,AVRX,"Avere Therapeutics, Inc. - Common Stock",stock,NasdaqGM,,,nasdaqtrader+yfinance
 etf:AVRY,AVRY,Avory Foundational ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:AVS,AVS,Aves,crypto,,,,crypti/cryptocurrencies
 etf:AVS,AVS,Direxion Daily AVGO Bear 1X Shares,etf,NasdaqGM,,,nasdaqtrader+yfinance
@@ -3526,6 +3528,7 @@ stock:BSL,BSL,Blackstone Senior Floating Rate 2027 Term Fund,stock,NYSE,United S
 stock:BSM,BSM,"Black Stone Minerals, L.P.",stock,NYSE,United States,Energy,nasdaqtrader+yfinance
 etf:BSMA,BSMA,Invesco Bulletshares 2036 Municipal Bond ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:BSMC,BSMC,Brandes U.S. Small-Mid Cap Value ETF,etf,Cboe US,,,nasdaqtrader+yfinance
+stock:BSML,BSML,BNY Mellon ETF Trust II - BNY Mellon Small Cap ETF,stock,Nasdaq,United States,,nasdaqtrader+yfinance
 etf:BSMQ,BSMQ,Invesco BulletShares (R) 2026 Municipal Bond ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:BSMR,BSMR,Invesco BulletShares (R) 2027 Municipal Bond ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:BSMS,BSMS,Invesco BulletShares (R) 2028 Municipal Bond ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
@@ -3953,7 +3956,7 @@ crypto:CAG,CAG,Change,crypto,,,,crypti/cryptocurrencies
 stock:CAG,CAG,"Conagra Brands, Inc.",stock,NYSE,United States,Consumer Defensive,nasdaqtrader+yfinance
 crypto:CAGA,CAGA,Crypto Asset Governance Alliance,crypto,,,,crypti/cryptocurrencies
 etf:CAGE,CAGE,Calamos Autocallable Growth ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-etf:CAGQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:CAGQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:CAH,CAH,Moon Tropica,crypto,,,,crypti/cryptocurrencies
 stock:CAH,CAH,"Cardinal Health, Inc.",stock,NYSE,United States,Healthcare,nasdaqtrader+yfinance
 crypto:CAI,CAI,Cai Token,crypto,,,,crypti/cryptocurrencies
@@ -4115,7 +4118,7 @@ stock:CATY,CATY,Cathay General Bancorp,stock,NasdaqGS,United States,Financial Se
 crypto:CATZ,CATZ,CatzCoin,crypto,,,,crypti/cryptocurrencies
 crypto:CAU,CAU,Canxium,crypto,,,,crypti/cryptocurrencies
 etf:CAUG,CAUG,Corgi U.S. Equities 15% Structured Buffer ETF - August Series,etf,Cboe US,,,nasdaqtrader+yfinance
-etf:CAV,CAV,VanEck California 0-5 Year Muni Ladder ETF,etf,Cboe US,,,nasdaqtrader+yfinance
+etf:CAV,CAV,VanEck California 0-5 Year Muni,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:CAVA,CAVA,Cavapoo,crypto,,,,crypti/cryptocurrencies
 stock:CAVA,CAVA,"CAVA Group, Inc.",stock,NYSE,United States,Consumer Cyclical,nasdaqtrader+yfinance
 crypto:CAVADA,CAVADA,Cavada,crypto,,,,crypti/cryptocurrencies
@@ -4660,7 +4663,7 @@ stock:CIGI,CIGI,Colliers International Group Inc.,stock,NasdaqGS,Canada,Real Est
 stock:CIGL,CIGL,Concorde International Group Ltd.,stock,NasdaqCM,Singapore,Industrials,nasdaqtrader+yfinance
 stock:CII,CII,"BlackRock Enhanced Large Cap Core Fund, Inc.",stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:CIIT,CIIT,"Tianci International, Inc.",stock,NasdaqCM,Hong Kong,Industrials,nasdaqtrader+yfinance
-stock:CIK,CIK,"UBS Asset Management Income Fund, Inc.",stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:CIK,CIK,"UBS Asset Management Income Fund, Inc.",stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:CIM,CIM,COINCOME,crypto,,,,crypti/cryptocurrencies
 stock:CIM,CIM,Chimera Investment Corporation,stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
 stock:CIM$A,CIM$A,Chimera Investment Corporation,stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
@@ -4769,7 +4772,7 @@ stock:CLIR,CLIR,ClearSign Technologies Corporation,stock,NasdaqCM,United States,
 crypto:CLIST,CLIST,Chainlist,crypto,,,,crypti/cryptocurrencies
 stock:CLLS,CLLS,Cellectis S.A.,stock,NasdaqGM,France,Healthcare,nasdaqtrader+yfinance
 crypto:CLM,CLM,CoinClaim,crypto,,,,crypti/cryptocurrencies
-stock:CLM,CLM,"Cornerstone Strategic Investment Fund, Inc.",stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:CLM,CLM,"Cornerstone Strategic Investment Fund, Inc.",stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:CLMB,CLMB,"Climb Global Solutions, Inc.",stock,NasdaqGM,United States,Technology,nasdaqtrader+yfinance
 crypto:CLMRS,CLMRS,Crolon Mars,crypto,,,,crypti/cryptocurrencies
 stock:CLMT,CLMT,"Calumet, Inc.",stock,NasdaqGS,United States,Basic Materials,nasdaqtrader+yfinance
@@ -6397,7 +6400,7 @@ crypto:DIP,DIP,Etherisc,crypto,,,,crypti/cryptocurrencies
 crypto:DIPA,DIPA,Doge Ipa,crypto,,,,crypti/cryptocurrencies
 etf:DIPR,DIPR,Corgi Space & Satellite Communi,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:DIPS,DIPS,YieldMax Short NVDA Option Income Strategy ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-stock:DIRT,DIRT,Northern Trust Rare Earth & Critical Metals ETF,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
+stock:DIRT,DIRT,Northern Funds - Northern Trust Rare Earth & Critical Metals ETF,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
 crypto:DIS,DIS,DisChain,crypto,,,,crypti/cryptocurrencies
 stock:DIS,DIS,The Walt Disney Company,stock,NYSE,United States,Communication Services,nasdaqtrader+yfinance
 crypto:DISCOVERY,DISCOVERY,DiscoveryIoT,crypto,,,,crypti/cryptocurrencies
@@ -6784,11 +6787,11 @@ crypto:DRS,DRS,Digital Rupees,crypto,,,,crypti/cryptocurrencies
 stock:DRS,DRS,"Leonardo DRS, Inc.",stock,NasdaqGS,United States,Industrials,nasdaqtrader+yfinance
 etf:DRSK,DRSK,Aptus Defined Risk ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:DRT,DRT,DomRaider,crypto,,,,crypti/cryptocurrencies
-stock:DRTG,DRTG,WisdomTree Structured Gold Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
+stock:DRTG,DRTG,Wisdomtree Structured Gold Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:DRTS,DRTS,Alpha Tau Medical Ltd.,stock,NasdaqCM,Israel,Healthcare,nasdaqtrader+yfinance
 stock:DRTSW,DRTSW,Alpha Tau Medical Ltd.,stock,NasdaqCM,Israel,,nasdaqtrader+yfinance
-stock:DRTU,DRTU,WisdomTree Unconstrained Defined Outcome Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
-stock:DRTW,DRTW,WisdomTree U.S. Core Defined Outcome Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
+stock:DRTU,DRTU,Wisdomtree Unconstrained Defined Outcome Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
+stock:DRTW,DRTW,Wisdomtree U.S. Core Defined Outcome Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:DRUG,DRUG,Bright Minds Biosciences Inc.,stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 etf:DRUP,DRUP,GraniteShares ETF Trust - GraniteShares Nasdaq Select Disruptors ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:DRV,DRV,Direxion Daily Real Estate Bear 3X Shares,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -7070,7 +7073,7 @@ crypto:E8,E8,Energy8,crypto,,,,crypti/cryptocurrencies
 crypto:EA,EA,EagleCoin,crypto,,,,crypti/cryptocurrencies
 stock:EA,EA,Electronic Arts Inc.,stock,NasdaqGS,United States,Communication Services,nasdaqtrader+yfinance
 crypto:EAC,EAC,Education Assessment Cult,crypto,,,,crypti/cryptocurrencies
-stock:EAD,EAD,Wells Fargo Advantage Funds - Allspring Income Opportunities Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:EAD,EAD,Wells Fargo Advantage Funds - Allspring Income Opportunities Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:EAF,EAF,GrafTech International Ltd.,stock,NYSE,United States,Industrials,nasdaqtrader+yfinance
 etf:EAFG,EAFG,Pacer Developed Markets Cash Cows Growth Leaders ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:EAFH,EAFH,Xtrackers MSCI EAFE 50% Hedged Equity ETF,etf,Cboe US,,,nasdaqtrader+yfinance
@@ -7344,7 +7347,7 @@ stock:EIG,EIG,"Employers Holdings, Inc.",stock,NYSE,United States,Financial Serv
 stock:EIIA,EIIA,Eagle Point Institutional Income Fund,stock,NYSE,United States,,nasdaqtrader+yfinance
 stock:EIKN,EIKN,"Eikon Therapeutics, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 crypto:EIM,EIM,Expert Infra,crypto,,,,crypti/cryptocurrencies
-stock:EIM,EIM,Eaton Vance Municipal Bond Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:EIM,EIM,Eaton Vance Municipal Bond Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 etf:EINC,EINC,VanEck Energy Income ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:EIPI,EIPI,FT Energy Income Partners Enhanced Income ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:EIPX,EIPX,FT Energy Income Partners Strategy ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -7726,14 +7729,14 @@ crypto:ERA7,ERA7,Era Token,crypto,,,,crypti/cryptocurrencies
 stock:ERAS,ERAS,"Erasca, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 crypto:ERB,ERB,ERBCoin,crypto,,,,crypti/cryptocurrencies
 crypto:ERC,ERC,EuropeCoin,crypto,,,,crypti/cryptocurrencies
-stock:ERC,ERC,Allspring Multi-Sector Income Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:ERC,ERC,Allspring Multi-Sector Income Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:ERC20,ERC20,ERC20,crypto,,,,crypti/cryptocurrencies
 crypto:ERD,ERD,Elrond,crypto,,,,crypti/cryptocurrencies
 crypto:ERE,ERE,Erecoin,crypto,,,,crypti/cryptocurrencies
 crypto:EREAL,EREAL,eREAL,crypto,,,,crypti/cryptocurrencies
 etf:ERET,ERET,Ishares Environmentally Aware Real Estate ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ERG,ERG,Ergo,crypto,,,,crypti/cryptocurrencies
-stock:ERH,ERH,Allspring Utilities and High Income Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:ERH,ERH,Allspring Utilities and High Income Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:ERIC,ERIC,Telefonaktiebolaget LM Ericsson (publ),stock,NasdaqGS,Sweden,Technology,nasdaqtrader+yfinance
 stock:ERIE,ERIE,Erie Indemnity Company,stock,NasdaqGS,United States,Financial Services,nasdaqtrader+yfinance
 stock:ERII,ERII,"Energy Recovery, Inc.",stock,NasdaqGS,United States,Industrials,nasdaqtrader+yfinance
@@ -8272,7 +8275,9 @@ stock:FBK,FBK,FB Financial Corporation,stock,NYSE,United States,Financial Servic
 etf:FBL,FBL,GraniteShares 2x Long META Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:FBLA,FBLA,"FB Bancorp, Inc.",stock,NasdaqCM,United States,Financial Services,nasdaqtrader+yfinance
 stock:FBLG,FBLG,"FibroBiologics, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
+stock:FBLL,FBLL,Football Manager SPAC Inc.,stock,NasdaqGM,Italy,,nasdaqtrader+yfinance
 stock:FBLLU,FBLLU,Football Manager SPAC Inc.,stock,NasdaqCM,Italy,Financial Services,nasdaqtrader+yfinance
+stock:FBLLW,FBLLW,Football Manager SPAC Inc.,stock,NasdaqGM,Italy,,nasdaqtrader+yfinance
 crypto:FBN,FBN,Five balance,crypto,,,,crypti/cryptocurrencies
 crypto:FBNB,FBNB,ForeverBNB,crypto,,,,crypti/cryptocurrencies
 stock:FBNC,FBNC,First Bancorp,stock,NasdaqGS,United States,Financial Services,nasdaqtrader+yfinance
@@ -8864,6 +8869,7 @@ etf:FMKT,FMKT,The Free Markets ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:FML,FML,FormulA,crypto,,,,crypti/cryptocurrencies
 stock:FMN,FMN,Federated Hermes Premier Municipal Income Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:FMNB,FMNB,Farmers National Banc Corp.,stock,NasdaqCM,United States,Financial Services,nasdaqtrader+yfinance
+stock:FMND,FMND,Formind Group Inc. - Class A Ordinary Shares,stock,NasdaqGM,,,nasdaqtrader+yfinance
 etf:FMNY,FMNY,First Trust New York High Income Municipal ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:FMQQ,FMQQ,FMQQ The Next Frontier Internet ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:FMS,FMS,Fresenius Medical Care AG,stock,NYSE,Germany,Healthcare,nasdaqtrader+yfinance
@@ -9180,7 +9186,7 @@ stock:FTDR,FTDR,"Frontdoor, Inc.",stock,NasdaqGS,United States,Consumer Cyclical
 etf:FTDS,FTDS,First Trust Dividend Strength ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:FTEC,FTEC,Fidelity MSCI Information Technology Index ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:FTEK,FTEK,"Fuel Tech, Inc.",stock,NasdaqCM,United States,Industrials,nasdaqtrader+yfinance
-stock:FTF,FTF,Franklin Limited Duration Income Trust,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:FTF,FTF,Franklin Limited Duration Income Trust,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:FTFT,FTFT,Future FinTech Group Inc.,stock,NasdaqCM,Hong Kong,Technology,nasdaqtrader+yfinance
 crypto:FTG,FTG,fantomGO,crypto,,,,crypti/cryptocurrencies
 etf:FTG,FTG,FullerThaler Behavioral Growth ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
@@ -9918,7 +9924,7 @@ stock:GLP,GLP,Global Partners LP,stock,NYSE,United States,Energy,nasdaqtrader+yf
 stock:GLPG,GLPG,Galapagos NV,stock,NasdaqGS,Belgium,Healthcare,nasdaqtrader+yfinance
 stock:GLPI,GLPI,"Gaming and Leisure Properties, Inc.",stock,NasdaqGS,United States,Real Estate,nasdaqtrader+yfinance
 crypto:GLQ,GLQ,GraphLinq Protocol,crypto,,,,crypti/cryptocurrencies
-stock:GLQ,GLQ,Clough Global Equity Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:GLQ,GLQ,Clough Global Equity Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:GLR,GLR,Glory Finance,crypto,,,,crypti/cryptocurrencies
 stock:GLRE,GLRE,"Greenlight Capital Re, Ltd.",stock,NasdaqGS,Cayman Islands,Financial Services,nasdaqtrader+yfinance
 etf:GLRY,GLRY,Inspire Growth ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -9930,7 +9936,7 @@ stock:GLU,GLU,The Gabelli Global Utility & Income Trust,stock,NYSE American,Unit
 stock:GLU$A,GLU$A,The Gabelli Global Utility &amp; Income Trust PFD A PUTT CAL,stock,NYSE American,,,nasdaqtrader+yfinance
 stock:GLU$B,GLU$B,The Gabelli Global Utility & Income Trust,stock,NYSE American,United States,,nasdaqtrader+yfinance
 stock:GLUE,GLUE,"Monte Rosa Therapeutics, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
-stock:GLV,GLV,Clough Global Dividend and Income Fund,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:GLV,GLV,Clough Global Dividend and Income Fund,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:GLW,GLW,Corning Incorporated,stock,NYSE,United States,Technology,nasdaqtrader+yfinance
 etf:GLWG,GLWG,Leverage Shares 2X Long GLW Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:GLX,GLX,GalaxyCoin,crypto,,,,crypti/cryptocurrencies
@@ -10223,7 +10229,7 @@ etf:GREK,GREK,Global X MSCI Greece ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:GRELF,GRELF,GRELF,crypto,,,,crypti/cryptocurrencies
 crypto:GREXIT,GREXIT,GrexitCoin,crypto,,,,crypti/cryptocurrencies
 crypto:GREY,GREY,Grey Token,crypto,,,,crypti/cryptocurrencies
-stock:GRF,GRF,"Eagle Capital Growth Fund, Inc.",stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:GRF,GRF,"Eagle Capital Growth Fund, Inc.",stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:GRFS,GRFS,"Grifols, S.A.",stock,NasdaqGS,Spain,Healthcare,nasdaqtrader+yfinance
 crypto:GRFT,GRFT,Graft Blockchain,crypto,,,,crypti/cryptocurrencies
 crypto:GRG,GRG,RigoBlock,crypto,,,,crypti/cryptocurrencies
@@ -10661,7 +10667,7 @@ stock:HCMA,HCMA,HCM III Acquisition Corp.,stock,NasdaqGM,United States,Financial
 stock:HCMAU,HCMAU,HCM III Acquisition Corp.,stock,NasdaqGM,United States,Financial Services,nasdaqtrader+yfinance
 stock:HCMAW,HCMAW,HCM III Acquisition Corp.,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
 etf:HCMT,HCMT,Direxion HCM Tactical Enhanced U.S. Equity Strategy ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-etf:HCOP,HCOP,Hartford Hybrid and Credit Opportunities ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+etf:HCOP,HCOP,Hartford Hybrid and Credit Opports ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:HCOW,HCOW,Amplify COWS Covered Call ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:HCRB,HCRB,Hartford Core Bond ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 stock:HCSG,HCSG,"Healthcare Services Group, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
@@ -11223,7 +11229,7 @@ stock:HWC,HWC,Hancock Whitney Corporation,stock,NasdaqGS,United States,Financial
 stock:HWCPZ,HWCPZ,Hancock Whitney Corporation - 6,stock,NasdaqGS,,,nasdaqtrader+yfinance
 etf:HWGV,HWGV,Hotchkis & Wiley Global Value Fund ETF Class,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:HWH,HWH,HWH International Inc.,stock,NasdaqCM,United States,Consumer Cyclical,nasdaqtrader+yfinance
-etf:HWHY,HWHY,Hotchkis & Wiley High Yield Fund,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:HWHY,HWHY,Hotchkis & Wiley High Yield Fund,stock,NasdaqGM,,,nasdaqtrader+yfinance
 etf:HWIV,HWIV,Hotchkis and Wiley International Value Fund ETF Class,etf,NasdaqGM,,,nasdaqtrader+yfinance
 stock:HWKN,HWKN,"Hawkins, Inc.",stock,NasdaqGS,United States,Basic Materials,nasdaqtrader+yfinance
 crypto:HWL,HWL,Howl City,crypto,,,,crypti/cryptocurrencies
@@ -12446,7 +12452,7 @@ stock:JHI,JHI,John Hancock Investors Trust,stock,NYSE,United States,Financial Se
 etf:JHID,JHID,John Hancock International High Dividend ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:JHLN,JHLN,JHancock Global Senior Loan ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:JHMB,JHMB,John Hancock Mortgage Backed Securities ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-stock:JHMC,JHMC,John Hancock Multi Asset Credit ETF,stock,NYSEArca,,,nasdaqtrader+yfinance
+stock:JHMC,JHMC,John Hancock Multi Asset Credit,stock,NYSEArca,,,nasdaqtrader+yfinance
 etf:JHMD,JHMD,John Hancock Multifactor Developed International ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:JHML,JHML,John Hancock Multifactor Large Cap ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:JHMM,JHMM,John Hancock Multifactor Mid Cap ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -12758,7 +12764,7 @@ stock:KBR,KBR,"KBR, Inc.",stock,NYSE,United States,Industrials,nasdaqtrader+yfin
 stock:KBSX,KBSX,FST Corp.,stock,NasdaqGM,Taiwan,Consumer Cyclical,nasdaqtrader+yfinance
 crypto:KBT,KBT,Kartblock,crypto,,,,crypti/cryptocurrencies
 crypto:KBTC,KBTC,Klondike BTC,crypto,,,,crypti/cryptocurrencies
-stock:KBTY,KBTY,Guinness Atkinson K-Beauty ETF,stock,NYSEArca,,,nasdaqtrader+yfinance
+etf:KBTY,KBTY,Guinness Atkinson K-Beauty ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:KBUF,KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:KBWB,KBWB,Invesco KBW Bank ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:KBWD,KBWD,Invesco KBW High Dividend Yield Financial ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
@@ -15587,7 +15593,7 @@ crypto:MXC,MXC,Machine Xchange Coin,crypto,,,,crypti/cryptocurrencies
 stock:MXC,MXC,Mexco Energy Corporation,stock,NYSE American,United States,Energy,nasdaqtrader+yfinance
 stock:MXCT,MXCT,"MaxCyte, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 stock:MXE,MXE,Mexico Equity & Income Fund Inc.,stock,NYSE,Mexico,Financial Services,nasdaqtrader+yfinance
-stock:MXF,MXF,"The Mexico Fund, Inc.",stock,NYSE,Mexico,Financial Services,nasdaqtrader+yfinance
+stock:MXF,MXF,"The Mexico Fund, Inc.",stock,NYSE,,,nasdaqtrader+yfinance
 etf:MXI,MXI,iShares Global Materials ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:MXL,MXL,"MaxLinear, Inc.",stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
 etf:MXLL,MXLL,Leverage Shares 2X Long MXL Daily ETF,etf,Cboe US,,,nasdaqtrader+yfinance
@@ -15852,7 +15858,7 @@ crypto:NDAU,NDAU,ndau,crypto,,,,crypti/cryptocurrencies
 crypto:NDC,NDC,NeverDie,crypto,,,,crypti/cryptocurrencies
 etf:NDEC,NDEC,Innovator Growth-100 Power Buffer ETF - December,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:NDIA,NDIA,Global X Funds - Global X India Active ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-etf:NDII,NDII,REX Nasdaq-100 Growth & Income ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:NDII,NDII,REX Nasdaq-100 Growth & Income ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 etf:NDIV,NDIV,Amplify Energy & Natural Resources Covered Call ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:NDLC,NDLC,NeedleCoin,crypto,,,,crypti/cryptocurrencies
 stock:NDLS,NDLS,Noodles & Company,stock,NasdaqGS,United States,Consumer Cyclical,nasdaqtrader+yfinance
@@ -16057,7 +16063,7 @@ stock:NHIVW,NHIVW,NewHold Investment Corp IV,stock,NasdaqGM,United States,,nasda
 stock:NHP,NHP,"National Healthcare Properties, Inc.",stock,NasdaqGM,United States,Real Estate,nasdaqtrader+yfinance
 stock:NHPAP,NHPAP,"National Healthcare Properties, Inc.",stock,NasdaqGM,United States,Real Estate,nasdaqtrader+yfinance
 stock:NHPBP,NHPBP,"National Healthcare Properties, Inc.",stock,NasdaqGM,United States,Real Estate,nasdaqtrader+yfinance
-stock:NHS,NHS,Neuberger Berman Income Funds - Neuberger High Yield Strategies Fund Inc.,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:NHS,NHS,Neuberger Berman Income Funds - Neuberger High Yield Strategies Fund Inc.,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:NHT,NHT,Neighbourhoods,crypto,,,,crypti/cryptocurrencies
 stock:NHTC,NHTC,Natural Health Trends Corp.,stock,NasdaqCM,United States,Consumer Cyclical,nasdaqtrader+yfinance
 etf:NHYB,NHYB,Nuveen High Yield Corporate Bond ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -16168,7 +16174,7 @@ stock:NMI,NMI,"Nuveen Municipal High Income Fund, Inc.",stock,NYSE,United States
 stock:NMIH,NMIH,"NMI Holdings, Inc.",stock,NasdaqGM,United States,Financial Services,nasdaqtrader+yfinance
 crypto:NMK,NMK,Namek,crypto,,,,crypti/cryptocurrencies
 crypto:NMKR,NMKR,NMKR,crypto,,,,crypti/cryptocurrencies
-stock:NML,NML,Neuberger Berman Income Funds - Neuberger Energy Infrastructure and Income Fund Inc.,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:NML,NML,Neuberger Berman Income Funds - Neuberger Energy Infrastructure and Income Fund Inc.,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:NMM,NMM,Navios Maritime Partners L.P.,stock,NYSE,Greece,Industrials,nasdaqtrader+yfinance
 stock:NMP,NMP,NMP Acquisition Corp.,stock,NasdaqGM,United States,Financial Services,nasdaqtrader+yfinance
 stock:NMPAR,NMPAR,NMP Acquisition Corp.,stock,NasdaqGM,United States,,nasdaqtrader+yfinance
@@ -16315,7 +16321,7 @@ stock:NRK,NRK,Nuveen New York AMT-Free Quality Municipal Income Fund,stock,NYSE,
 crypto:NRM,NRM,Neuromachine,crypto,,,,crypti/cryptocurrencies
 crypto:NRN,NRN,Doc.ai Neuron,crypto,,,,crypti/cryptocurrencies
 crypto:NRO,NRO,Neuro,crypto,,,,crypti/cryptocurrencies
-stock:NRO,NRO,Neuberger Berman Income Funds - Neuberger Real Estate Securities Income Fund Inc.,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:NRO,NRO,Neuberger Berman Income Funds - Neuberger Real Estate Securities Income Fund Inc.,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:NRP,NRP,Neural Protocol,crypto,,,,crypti/cryptocurrencies
 stock:NRP,NRP,Natural Resource Partners L.P.,stock,NYSE,United States,Energy,nasdaqtrader+yfinance
 etf:NRR,NRR,Bitwise NEAR ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -16612,7 +16618,7 @@ crypto:NYN,NYN,NYNJA,crypto,,,,crypti/cryptocurrencies
 etf:NYNY,NYNY,Corgi NYC Based ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:NYSX,NYSX,Global X NYSE 100 ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:NYT,NYT,The New York Times Company,stock,NYSE,United States,Communication Services,nasdaqtrader+yfinance
-etf:NYV,NYV,VanEck New York 0-5 Year Muni Ladder ETF,etf,Cboe US,,,nasdaqtrader+yfinance
+etf:NYV,NYV,VanEck New York 0-5 Year Muni L,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:NYX,NYX,NYXCOIN,crypto,,,,crypti/cryptocurrencies
 stock:NYXH,NYXH,Nyxoah SA,stock,NasdaqGM,Belgium,Healthcare,nasdaqtrader+yfinance
 etf:NYYY,NYYY,xETFs NVDA Daily Income ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -16809,7 +16815,7 @@ stock:OHAC,OHAC,Oceanhawk Acquisition Corp,stock,NasdaqCM,United States,Financia
 stock:OHACR,OHACR,Oceanhawk Acquisition Corp,stock,NasdaqCM,United States,,nasdaqtrader+yfinance
 stock:OHACU,OHACU,Oceanhawk Acquisition Corp,stock,NasdaqCM,United States,Financial Services,nasdaqtrader+yfinance
 crypto:OHANDY,OHANDY,Orbit Bridge Klaytn Handy,crypto,,,,crypti/cryptocurrencies
-stock:OHI,OHI,"Omega Healthcare Investors, Inc.",stock,NYSE,,,nasdaqtrader+yfinance
+stock:OHI,OHI,"Omega Healthcare Investors, Inc.",stock,NYSE,United States,Real Estate,nasdaqtrader+yfinance
 crypto:OHM,OHM,Olympus,crypto,,,,crypti/cryptocurrencies
 crypto:OHMv2,OHMv2,Olympus v2,crypto,,,,crypti/cryptocurrencies
 crypto:OHO,OHO,OHO,crypto,,,,crypti/cryptocurrencies
@@ -17842,7 +17848,7 @@ stock:PHVS,PHVS,Pharvaris N.V.,stock,NasdaqGS,Switzerland,Healthcare,nasdaqtrade
 crypto:PHX,PHX,Phoenix Finance,crypto,,,,crypti/cryptocurrencies
 stock:PHXE$,PHXE$,"Phoenix Energy One, LLC",stock,NYSE American,United States,,nasdaqtrader+yfinance
 etf:PHYL,PHYL,PGIM Active High Yield Bond ETF,etf,Cboe US,,,nasdaqtrader+yfinance
-stock:PHYS,PHYS,Sprott Physical Gold Trust,stock,NYSE American,,,nasdaqtrader+yfinance
+stock:PHYS,PHYS,Sprott Physical Gold Trust,stock,NYSE,,,nasdaqtrader+yfinance
 crypto:PI,PI,Plian,crypto,,,,crypti/cryptocurrencies
 stock:PI,PI,"Impinj, Inc.",stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
 crypto:PIAS,PIAS,PIAS,crypto,,,,crypti/cryptocurrencies
@@ -20219,7 +20225,7 @@ stock:SCE$M,SCE$M,SCE Trust VII,stock,NYSE,,,nasdaqtrader+yfinance
 stock:SCE$N,SCE$N,SCE Trust VIII,stock,NYSE,,,nasdaqtrader+yfinance
 etf:SCEC,SCEC,Sterling Capital Enhanced Core Bond ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:SCEP,SCEP,Sterling Capital Hedged Equity Premium Income ETF,etf,Cboe US,,,nasdaqtrader+yfinance
-etf:SCFL,SCFL,Sterling Capital Large Cap Value Focused Factor ETF,etf,Cboe US,,,nasdaqtrader+yfinance
+etf:SCFL,SCFL,Sterling Capital Large Cap Valu,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:SCFX,SCFX,Shui CFX,crypto,,,,crypti/cryptocurrencies
 crypto:SCH,SCH,SoccerHub,crypto,,,,crypti/cryptocurrencies
 etf:SCHA,SCHA,Schwab U.S. Small-Cap ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -20274,7 +20280,7 @@ etf:SCMB,SCMB,Schwab Municipal Bond ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:SCMC,SCMC,Sterling Capital Multi-Strategy Income ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:SCMY,SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:SCN,SCN,Swiscoin,crypto,,,,crypti/cryptocurrencies
-etf:SCNC,SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,etf,Cboe US,,,nasdaqtrader+yfinance
+etf:SCNC,SCNC,Sterling Capital North Carolina,etf,Cboe US,,,nasdaqtrader+yfinance
 stock:SCNI,SCNI,Scinai Immunotherapeutics Ltd.,stock,NasdaqCM,Israel,Healthcare,nasdaqtrader+yfinance
 etf:SCNM,SCNM,Sterling Capital National Municipal Bond ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:SCNR,SCNR,Swapscanner,crypto,,,,crypti/cryptocurrencies
@@ -21495,7 +21501,7 @@ stock:SPOT,SPOT,Spotify Technology S.A.,stock,NYSE,Sweden,Communication Services
 crypto:SPOTS,SPOTS,Spots,crypto,,,,crypti/cryptocurrencies
 crypto:SPOX,SPOX,Sports Future Exchange Token,crypto,,,,crypti/cryptocurrencies
 stock:SPPL,SPPL,Simpple Ltd.,stock,NasdaqCM,Singapore,Industrials,nasdaqtrader+yfinance
-stock:SPPP,SPPP,Sprott Physical Platinum & Palladium Tr,stock,NYSE American,,,nasdaqtrader+yfinance
+stock:SPPP,SPPP,Sprott Physical Platinum & Palladium Tr,stock,NYSE,,,nasdaqtrader+yfinance
 stock:SPRB,SPRB,"Spruce Biosciences, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 stock:SPRC,SPRC,SciSparc Ltd.,stock,NasdaqCM,Israel,Healthcare,nasdaqtrader+yfinance
 etf:SPRE,SPRE,SP Funds S&P Global REIT Sharia ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -22788,7 +22794,7 @@ crypto:TNGBL,TNGBL,Tangible,crypto,,,,crypti/cryptocurrencies
 stock:TNGX,TNGX,"Tango Therapeutics, Inc.",stock,NasdaqGM,United States,Healthcare,nasdaqtrader+yfinance
 etf:TNGY,TNGY,Tortoise Energy Fund,etf,NYSE,,,nasdaqtrader+yfinance
 stock:TNK,TNK,Teekay Tankers Ltd.,stock,NYSE,Bermuda,Energy,nasdaqtrader+yfinance
-stock:TNL,TNL,Travel + Leisure Co.,stock,NYSE,,,nasdaqtrader+yfinance
+stock:TNL,TNL,Travel + Leisure Co.,stock,NYSE,United States,Consumer Cyclical,nasdaqtrader+yfinance
 stock:TNMG,TNMG,TNL Mediagene,stock,NasdaqCM,Japan,Communication Services,nasdaqtrader+yfinance
 stock:TNON,TNON,"Tenon Medical, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 stock:TNONW,TNONW,"Tenon Medical, Inc.",stock,NasdaqCM,,,nasdaqtrader+yfinance
@@ -24198,7 +24204,7 @@ etf:VIXY,VIXY,ProShares VIX Short-Term Futures ETF,etf,Cboe US,,,nasdaqtrader+yf
 crypto:VIZ,VIZ,Vision City,crypto,,,,crypti/cryptocurrencies
 crypto:VIZSLASWAP,VIZSLASWAP,VizslaSwap,crypto,,,,crypti/cryptocurrencies
 stock:VJET,VJET,"Flyte Aviation, Inc.",stock,NYSE American,United States,Industrials,nasdaqtrader+yfinance
-stock:VKI,VKI,Invesco Advantage Municipal Income Trust II,stock,NYSE American,United States,Financial Services,nasdaqtrader+yfinance
+stock:VKI,VKI,Invesco Advantage Municipal Income Trust II,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 crypto:VKNF,VKNF,VKENAF,crypto,,,,crypti/cryptocurrencies
 stock:VKQ,VKQ,Invesco Municipal Trust,stock,NYSE,United States,Financial Services,nasdaqtrader+yfinance
 stock:VKTX,VKTX,"Viking Therapeutics, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
@@ -25531,7 +25537,7 @@ crypto:XPST,XPST,PokerSports,crypto,,,,crypti/cryptocurrencies
 crypto:XPT,XPT,Cryptobuyer,crypto,,,,crypti/cryptocurrencies
 crypto:XPTP,XPTP,xPTP,crypto,,,,crypti/cryptocurrencies
 crypto:XPTX,XPTX,PlatinumBAR,crypto,,,,crypti/cryptocurrencies
-etf:XPU,XPU,KICK CPU ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:XPU,XPU,KICK CPU ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:XPX,XPX,ProximaX,crypto,,,,crypti/cryptocurrencies
 crypto:XPY,XPY,PayCoin,crypto,,,,crypti/cryptocurrencies
 etf:XQBT,XQBT,Amplify Top 10 Quantum ETF,etf,NYSEArca,,,nasdaqtrader+yfinance

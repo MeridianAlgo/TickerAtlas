@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13947 unique tickers
+# Total: 13953 unique tickers
 A
 AA
 AAA
@@ -50,6 +50,7 @@ AAPW
 AAPX
 AAPY
 AARD
+AASE
 AAT
 AAUA
 AAUB
@@ -1098,6 +1099,7 @@ AVOS
 AVPT
 AVR
 AVRE
+AVRX
 AVRY
 AVS
 AVSC
@@ -1900,6 +1902,7 @@ BSL
 BSM
 BSMA
 BSMC
+BSML
 BSMQ
 BSMR
 BSMS
@@ -4291,7 +4294,9 @@ FBK
 FBL
 FBLA
 FBLG
+FBLL
 FBLLU
+FBLLW
 FBNC
 FBND
 FBOT
@@ -4688,6 +4693,7 @@ FMIG
 FMKT
 FMN
 FMNB
+FMND
 FMNY
 FMQQ
 FMS
