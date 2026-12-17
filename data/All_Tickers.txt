@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13988 unique tickers
+# Total: 13993 unique tickers
 A
 AA
 AAA
@@ -4993,6 +4993,7 @@ FXY
 FXZ
 FYC
 FYEE
+FYEG
 FYLD
 FYT
 FYX
@@ -6741,6 +6742,7 @@ JELM
 JEM
 JEMA
 JEMB
+JEMP
 JENA
 JENA.R
 JENA.U
@@ -6826,6 +6828,7 @@ JOBY
 JOE
 JOET
 JOF
+JOHI
 JOJO
 JONE
 JONER
@@ -7386,6 +7389,7 @@ LINK
 LINT
 LION
 LIQT
+LIS
 LIT
 LITB
 LITC
@@ -13236,6 +13240,7 @@ WABF
 WAFD
 WAFDP
 WAFU
+WAGI
 WAGN
 WAI
 WAL
