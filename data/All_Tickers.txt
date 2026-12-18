@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13993 unique tickers
+# Total: 13994 unique tickers
 A
 AA
 AAA
@@ -6909,6 +6909,7 @@ JUNT
 JUNW
 JUNZ
 JUSA
+JUSE
 JUST
 JVA
 JVAL
