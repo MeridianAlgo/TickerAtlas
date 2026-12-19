@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13994 unique tickers
+# Total: 13997 unique tickers
 A
 AA
 AAA
@@ -1405,6 +1405,7 @@ BEKE
 BELFA
 BELFB
 BELT
+BELW
 BEMB
 BEMD
 BEN
@@ -4473,6 +4474,7 @@ FFLG
 FFLS
 FFLV
 FFLX
+FFM
 FFND
 FFOG
 FFOX
@@ -7226,6 +7228,7 @@ LANV
 LAPR
 LAR
 LARK
+LARSU
 LASC
 LASE
 LASR
