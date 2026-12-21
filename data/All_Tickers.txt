@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 13997 unique tickers
+# Total: 14001 unique tickers
 A
 AA
 AAA
@@ -3469,6 +3469,7 @@ DPST
 DPU
 DPZ
 DQ
+DQDE
 DQJN
 DQSE
 DRAC
@@ -7954,6 +7955,8 @@ MITT
 MITT$A
 MITT$B
 MITT$C
+MITT$D
+MITT$E
 MIVL
 MIY
 MJ
@@ -8791,6 +8794,7 @@ NTWK
 NTWO
 NTWOU
 NTWOW
+NTZ
 NU
 NUAG
 NUAI
