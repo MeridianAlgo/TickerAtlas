@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 14013 unique tickers
+# Total: 14021 unique tickers
 A
 AA
 AAA
@@ -1418,6 +1418,7 @@ BENJ
 BEP
 BEP$A
 BEPC
+BEPF$A
 BEPH
 BEPI
 BEPJ
@@ -6488,6 +6489,9 @@ IPX
 IPXG
 IPXGU
 IPXGW
+IPXX
+IPXXU
+IPXXW
 IQ
 IQDF
 IQDG
@@ -8960,6 +8964,7 @@ OAK$A
 OAK$B
 OAKB
 OAKG
+OAKH
 OAKI
 OAKL
 OAKM
@@ -10158,6 +10163,8 @@ QMY
 QNBC
 QNC
 QNCX
+QNDB
+QNDP
 QNDX
 QNME
 QNRX
@@ -10760,6 +10767,7 @@ RWO
 RWR
 RWT
 RWT$A
+RWT$B
 RWTN
 RWTO
 RWTP
