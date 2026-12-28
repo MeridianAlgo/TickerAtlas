@@ -1192,17 +1192,17 @@ crypto:ANT,ANT,Aragon,crypto,,,,crypti/cryptocurrencies
 stock:ANT,ANT,"Anthropic, PBC",stock,NasdaqGS,United States,Technology,nasdaqtrader+yfinance
 stock:ANTA,ANTA,Antalpha Platform Holding Compa,stock,NasdaqGM,Singapore,Financial Services,nasdaqtrader+yfinance
 crypto:ANTC,ANTC,AntiLitecoin,crypto,,,,crypti/cryptocurrencies
-etf:ANTC,ANTC,Defiance 2X ANT Long Daily ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ANTC,ANTC,Defiance 2X ANT Long Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:ANTD,ANTD,Direxion Daily Anthropic Bear 2X ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ANTE,ANTE,ANTE,crypto,,,,crypti/cryptocurrencies
 crypto:ANTEX,ANTEX,Antex,crypto,,,,crypti/cryptocurrencies
 crypto:ANTI,ANTI,Anti Bitcoin,crypto,,,,crypti/cryptocurrencies
 crypto:ANTIS,ANTIS,Antis Inu,crypto,,,,crypti/cryptocurrencies
-etf:ANTO,ANTO,Direxion Daily Anthropic Bull 2X ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:ANTO,ANTO,Direxion Daily Anthropic Bull 2X ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 stock:ANTQ,ANTQ,Defiance 2X ANT Short Daily ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:ANTS,ANTS,ANTS Reloaded,crypto,,,,crypti/cryptocurrencies
 etf:ANTT,ANTT,Tradr 2X Long Anthropic Daily ETF,etf,Cboe US,,,nasdaqtrader+yfinance
-stock:ANTU,ANTU,Proshares Ultra Anthropic,stock,NasdaqGM,,,nasdaqtrader+yfinance
+etf:ANTU,ANTU,Proshares Ultra Anthropic,etf,NasdaqGM,,,nasdaqtrader+yfinance
 etf:ANTW,ANTW,Anthropic AI Lab Ecosystem ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 stock:ANTX,ANTX,"AN2 Therapeutics, Inc.",stock,NasdaqGS,United States,Healthcare,nasdaqtrader+yfinance
 stock:ANTY,ANTY,ProShares UltraShort Anthropic,stock,NasdaqGM,,,nasdaqtrader+yfinance
@@ -3965,7 +3965,7 @@ crypto:CAG,CAG,Change,crypto,,,,crypti/cryptocurrencies
 stock:CAG,CAG,"Conagra Brands, Inc.",stock,NYSE,United States,Consumer Defensive,nasdaqtrader+yfinance
 crypto:CAGA,CAGA,Crypto Asset Governance Alliance,crypto,,,,crypti/cryptocurrencies
 etf:CAGE,CAGE,Calamos Autocallable Growth ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-etf:CAGQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
+stock:CAGQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,stock,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:CAH,CAH,Moon Tropica,crypto,,,,crypti/cryptocurrencies
 stock:CAH,CAH,"Cardinal Health, Inc.",stock,NYSE,United States,Healthcare,nasdaqtrader+yfinance
 crypto:CAI,CAI,Cai Token,crypto,,,,crypti/cryptocurrencies
@@ -5552,7 +5552,7 @@ etf:CTEF,CTEF,Castellan Targeted Equity ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 stock:CTEV,CTEV,Claritev Corporation,stock,NYSE,United States,Healthcare,nasdaqtrader+yfinance
 crypto:CTF,CTF,CyberTime Finance,crypto,,,,crypti/cryptocurrencies
 crypto:CTG,CTG,City Tycoon Games,crypto,,,,crypti/cryptocurrencies
-stock:CTGG,CTGG,Qwest Corporation 6.500% Senior Notes due 2051,stock,NYSE,,,nasdaqtrader+yfinance
+stock:CTGG,CTGG,Qwest Corporation 6.500% Senior Notes due 2051,stock,NasdaqGS,,,nasdaqtrader+yfinance
 stock:CTGO,CTGO,Contango Silver & Gold Inc.,stock,NYSE American,United States,Basic Materials,nasdaqtrader+yfinance
 stock:CTHH,CTHH,Qwest Corporation 6.750% Senior Notes due 2052,stock,NasdaqGS,,,nasdaqtrader+yfinance
 crypto:CTI,CTI,ClinTex CTi,crypto,,,,crypti/cryptocurrencies
@@ -12338,7 +12338,7 @@ etf:JADB,JADB,Aptus January Deep Buffer ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 crypto:JADE,JADE,Jade Protocol,crypto,,,,crypti/cryptocurrencies
 etf:JADE,JADE,JPMorgan Active Developing Markets Equity ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:JADEC,JADEC,Jade Currency,crypto,,,,crypti/cryptocurrencies
-stock:JAGU,JAGU,Jaguar Uranium Corp.,stock,NYSE American,Canada,Energy,nasdaqtrader+yfinance
+stock:JAGU,JAGU,Jaguar Uranium Corp.,stock,NYSE American,,,nasdaqtrader+yfinance
 stock:JAGX,JAGX,"Jaguar Health, Inc.",stock,NasdaqCM,United States,Healthcare,nasdaqtrader+yfinance
 crypto:JAIHO,JAIHO,Jaiho Crypto,crypto,,,,crypti/cryptocurrencies
 etf:JAJL,JAJL,Innovator Equity Defined Protection ETF - 6 Mo Jan/Jul,etf,Cboe US,,,nasdaqtrader+yfinance
@@ -15524,6 +15524,7 @@ crypto:MTW,MTW,Meta Space 2045,crypto,,,,crypti/cryptocurrencies
 stock:MTW,MTW,"The Manitowoc Company, Inc.",stock,NYSE,United States,Industrials,nasdaqtrader+yfinance
 crypto:MTX,MTX,Matryx,crypto,,,,crypti/cryptocurrencies
 stock:MTX,MTX,Minerals Technologies Inc.,stock,NYSE,United States,Basic Materials,nasdaqtrader+yfinance
+stock:MTXL,MTXL,"Eos SENOLYTIX, Inc.  - Common Stock",stock,,,,nasdaqtrader+yfinance
 crypto:MTXLT,MTXLT,Tixl,crypto,,,,crypti/cryptocurrencies
 crypto:MTY,MTY,Viddli,crypto,,,,crypti/cryptocurrencies
 etf:MTYY,MTYY,GraniteShares YieldBoost MSTR ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
@@ -15554,7 +15555,7 @@ crypto:MUMU,MUMU,Mumu,crypto,,,,crypti/cryptocurrencies
 crypto:MUN,MUN,MUNcoin,crypto,,,,crypti/cryptocurrencies
 etf:MUNA,MUNA,Northern Trust 2030 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:MUNB,MUNB,Northern Trust 2035 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
-etf:MUNC,MUNC,Northern Trust 2045 Tax-Exempt Distributing Ladder ETF,etf,NYSE Arca,,,nasdaqtrader+yfinance
+etf:MUNC,MUNC,Northern Trust 2045 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 crypto:MUNCH,MUNCH,Munch Token,crypto,,,,crypti/cryptocurrencies
 etf:MUND,MUND,Northern Trust 2055 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
 etf:MUNF,MUNF,Northern Trust 2036 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,,,nasdaqtrader+yfinance
@@ -18562,7 +18563,7 @@ stock:PSKY,PSKY,Paramount Skydance Corporation,stock,NasdaqGS,United States,Comm
 crypto:PSL,PSL,Pastel,crypto,,,,crypti/cryptocurrencies
 etf:PSL,PSL,Invesco Dorsey Wright Consumer Staples Momentum ETF,etf,NasdaqGM,,,nasdaqtrader+yfinance
 crypto:PSLIP,PSLIP,Pinkslip Finance,crypto,,,,crypti/cryptocurrencies
-stock:PSLV,PSLV,Sprott Physical Silver Trust,stock,NYSE American,,,nasdaqtrader+yfinance
+stock:PSLV,PSLV,Sprott Physical Silver Trust,stock,NYSE,,,nasdaqtrader+yfinance
 crypto:PSM,PSM,Prasm,crypto,,,,crypti/cryptocurrencies
 etf:PSMD,PSMD,Pacer Swan SOS Moderate (January) ETF,etf,Cboe US,,,nasdaqtrader+yfinance
 etf:PSMJ,PSMJ,Pacer Swan SOS Moderate (July) ETF,etf,Cboe US,,,nasdaqtrader+yfinance

@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 14021 unique tickers
+# Total: 14022 unique tickers
 A
 AA
 AAA
@@ -8276,6 +8276,7 @@ MTUS
 MTVA
 MTW
 MTX
+MTXL
 MTYY
 MTZ
 MU
