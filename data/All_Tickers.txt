@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 14033 unique tickers
+# Total: 14036 unique tickers
 A
 AA
 AAA
@@ -5303,6 +5303,7 @@ GLQ
 GLRE
 GLRY
 GLSI
+GLTK
 GLTR
 GLU
 GLU$A
@@ -8785,6 +8786,7 @@ NTB
 NTCL
 NTCR
 NTCT
+NTEN
 NTES
 NTGR
 NTH
@@ -11974,6 +11976,7 @@ TBCV
 TBCVU
 TBCVW
 TBF
+TBFB
 TBFC
 TBFG
 TBG
