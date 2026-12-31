@@ -1,5 +1,5 @@
 # Combined US and Global stock universe
-# Total: 14036 unique tickers
+# Total: 14040 unique tickers
 A
 AA
 AAA
@@ -405,6 +405,7 @@ AIBN
 AIBU
 AIBZ
 AICH
+AIDI
 AIDX
 AIED
 AIEQ
@@ -856,6 +857,7 @@ ARKD
 ARKE
 ARKF
 ARKG
+ARKH
 ARKI
 ARKK
 ARKO
@@ -1049,6 +1051,8 @@ AUR
 AURA
 AURE
 AUROW
+AUSB
+AUSE
 AUSF
 AUSM
 AUST
